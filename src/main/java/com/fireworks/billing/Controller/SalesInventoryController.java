@@ -13,7 +13,8 @@ import com.fireworks.billing.DTO.SalesInventoryDTO;
 import com.fireworks.billing.Service.SalesInventoryService;
 import com.fireworks.billing.utill.CommonResponse;
 
-@CrossOrigin(origins ="*", allowedHeaders = "*")
+//@CrossOrigin(origins ="*", allowedHeaders = "*")
+@CrossOrigin(origins = "http://localhost:4200", allowedHeaders = "*")
 @RestController
 @RequestMapping("/api/inventory")
 @RequiredArgsConstructor

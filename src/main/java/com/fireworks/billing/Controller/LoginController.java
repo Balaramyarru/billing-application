@@ -15,7 +15,8 @@ import com.fireworks.billing.Service.LoginService;
 import com.fireworks.billing.utill.CommonResponse;
 
 
-@CrossOrigin(origins ="*", allowedHeaders = "*")
+//@CrossOrigin(origins ="*", allowedHeaders = "*")
+@CrossOrigin(origins = "http://localhost:4200", allowedHeaders = "*")
 @RestController
 @RequestMapping("/aadhyalogin")
 public class LoginController {

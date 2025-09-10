@@ -10,7 +10,8 @@ import com.fireworks.billing.Service.CustomerService;
 
 import java.util.List;
 
-@CrossOrigin(origins ="*", allowedHeaders = "*")
+//@CrossOrigin(origins ="*", allowedHeaders = "*")
+@CrossOrigin(origins = "http://localhost:4200", allowedHeaders = "*")
 @RestController
 @RequestMapping("/api/customers")
 public class CustomerController {

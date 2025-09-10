@@ -7,8 +7,8 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.3.3</version> <!-- ✅ aligns with Spring Framework 6.1.x -->
-        <relativePath/> <!-- lookup parent from repository -->
+        <version>3.3.3</version>
+        <relativePath/>
     </parent>
 
     <groupId>com.fireworksbilling</groupId>
@@ -23,7 +23,6 @@
         <java.version>17</java.version>
     </properties>
 
-    <!-- ✅ Force Spring versions to 6.1.12 to avoid rogue 6.2.x jars -->
     <dependencyManagement>
         <dependencies>
             <dependency>
@@ -65,7 +64,6 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-web-services</artifactId>
             <exclusions>
-                <!-- 🚫 exclude wrong spring versions if pulled -->
                 <exclusion>
                     <groupId>org.springframework</groupId>
                     <artifactId>spring-webmvc</artifactId>
@@ -106,6 +104,12 @@
             <artifactId>spring-boot-starter-tomcat</artifactId>
             <scope>provided</scope>
         </dependency>
+        
+        <dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-actuator</artifactId>
+</dependency>
+        
 
         <!-- Testing -->
         <dependency>
@@ -116,6 +120,9 @@
     </dependencies>
 
     <build>
+        <!-- 🔑 This ensures your WAR is named ROOT.war -->
+        <finalName>ROOT</finalName>
+
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
